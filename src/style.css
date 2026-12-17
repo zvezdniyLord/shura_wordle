@@ -144,3 +144,21 @@ button {
     border: 2px solid #41464E;
     border-radius: 14px;
 }
+
+.green {
+    background-color: #10B981;
+    color: #fff;
+    border: 1px solid #fff;
+} 
+
+.yellow {
+    background-color: #F59E0B;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.gray {
+    background-color: #334155;
+    color: #fff;
+    border: 1px solid #334155;
+}
