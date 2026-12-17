@@ -1,0 +1,146 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+    background-color: #0F172A;
+}
+
+img {
+    display: block;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.header {
+    margin-top: 40px;
+    border-bottom: 1px solid #283243;
+    padding-bottom: 30px;
+}
+
+.header__content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.header__content-p {
+    color: #94A3B8;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    background-color: #10B981;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+
+.logo__text {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.header__content-title {
+    color: #fff;
+    font-size: 31px;
+}
+
+.word_shura {
+    color: #10B981;
+    font-size: 31px;
+}
+
+.header__content-rules {
+    width: 115px;
+    height: 44px;
+    background-color: #1C232E;
+    border: 1px solid #303B4B;
+    color: #CBD5E1;
+    border-radius: 12px;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gameboard__textplace {
+    text-align: center;
+    background-color: #1C5443;
+    color: #A7F3D0;
+    border: 1px solid #132A25;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 16px 50px;
+    border-radius: 12px
+}
+
+.gameboard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.gameboard__row {
+    display: flex;
+    gap: 12px;
+}
+
+.gameboard__item {
+    width: 70px;
+    height: 70px;
+    border: 2px solid #59616B;
+    border-radius: 12px;
+    margin-top: 12px;
+    background-color: inherit;
+    color: #fff;
+    display: flex;
+    font-size: 34px;
+}
+
+.keyboards__block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn_keyboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnKey {
+    width: 56px;
+    height: 56px;
+    background-color: #30343A;
+    color: #fff;
+    font-size: 18px;
+    margin: 7px;
+    border: 2px solid #41464E;
+    border-radius: 14px;
+}
